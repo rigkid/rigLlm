@@ -1,0 +1,29 @@
+{
+  "name": "rigLlm",
+  "url": "https://github.com/rigkid/rigLlm.git",
+  "ref": "main",
+  "version": "0.1.0",
+  "author": "Rigkid",
+  "license": "MIT Rigkid Contributors",
+  "description": "Local LLM trunk: ILlmBackend registry, loopback OpenAI-compatible client, streaming agent chat with tools, ECS tools, workspace file tools (CodeBridge), rig.llm codecs. Headless; engines are leaf packs.",
+  "dependencies": [
+    {
+      "name": "rigLlmComponent",
+      "url": "https://github.com/rigkid/rigLlmComponent.git",
+      "ref": "main"
+    },
+    {
+      "name": "rigAssetLib",
+      "url": "https://github.com/rigkid/rigAssetLib.git",
+      "ref": "main"
+    },
+    {
+      "name": "rigAcp",
+      "url": "https://github.com/rigkid/rigAcp.git",
+      "ref": "main"
+    }
+  ],
+  "include_paths": [
+    "src"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "example-llm",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Self-test for the rigLlm trunk: client, SSE decoder, tool loop, ECS tools, rig.llm codecs - against a loopback fake engine (no model needed)",
+  "window": { "width": 640, "height": 360, "title": "example-llm" },
+  "dependencies": [
+    { "name": "rigLlmComponent", "url": "https://github.com/rigkid/rigLlmComponent.git", "ref": "main" },
+    { "name": "rigLlm", "url": "https://github.com/rigkid/rigLlm.git", "ref": "main" }
+  ]
+}
