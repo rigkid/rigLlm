@@ -34,7 +34,7 @@ void rigLlm::setup() {
 	};
 	applyPrefs();
 	if (auto* settings = engine->getSettingsManager()) {
-		settings->registerPreferences("rigLlm.prefs", "rigLlm", &m_prefs, applyPrefs);
+		settings->registerPreferences("rigLlm.prefs", "rigLlm", &m_prefs, applyPrefs, "AI");
 		settings->clearDirty();
 	}
 
