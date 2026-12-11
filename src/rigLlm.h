@@ -27,6 +27,7 @@ class rigLlm : public IPack {
 
 	bool init() override;
 	void setup() override;
+	void update(float deltaTime) override;
 	void cleanup() override;
 
 	/**
@@ -53,8 +54,6 @@ class rigLlm : public IPack {
 	const LlmPrefs& prefs() const { return m_prefs; }
 
   private:
-	void tick();
-
 	LlmPrefs m_prefs;
 	std::vector<std::shared_ptr<ILlmBackend>> m_backends;
 	LlmChat m_chat;

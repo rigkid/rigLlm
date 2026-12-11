@@ -40,11 +40,12 @@ void rigLlm::setup() {
 
 	llmAddEcsTools(m_chat);
 
-	if (auto* ecs = engine->getECSManager()) {
-		ecs->registerSystem("rigLlm.tick", SystemPhase::Update,
-							[this](MEcs& world) { m_chat.pollTools(&world); });
-	}
 	spdlog::info("[rigLlm] setup - backends={}", m_backends.size());
+}
+
+void rigLlm::update(float) {
+	auto* engine = getEngine();
+	m_chat.pollTools(engine ? engine->getECSManager() : nullptr);
 }
 
 void rigLlm::cleanup() {
