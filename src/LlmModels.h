@@ -7,7 +7,7 @@ namespace rigkit {
 
 /**
  * @brief Model files of the shared `llm` lane (or any folder) found on disk.
- * @details Usage: `llmScanModels(AppPaths::getSharedModelsDir("llm"), {".gguf"})` from a leaf
+ * @details Usage: `llmScanModels(appPaths::getSharedModelsDir("llm"), {".gguf"})` from a leaf
  * backend's refresh. Indexes the folder with a rigAssetLib catalog (so ids and favorites are
  * shared by every app using it) and returns absolute paths sorted by path. Walks the disk once
  * per call - never call per frame. Returns empty when the folder does not exist; never creates

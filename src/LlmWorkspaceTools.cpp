@@ -7,8 +7,8 @@
 namespace rigkit {
 
 bool llmPathUnderRoot(const std::string& root, const std::string& absPath) {
-	const std::string r = CodeBridge::normalizePath(root);
-	const std::string p = CodeBridge::normalizePath(absPath);
+	const std::string r = codeBridge::normalizePath(root);
+	const std::string p = codeBridge::normalizePath(absPath);
 	if (p == r) {
 		return true;
 	}
@@ -43,7 +43,7 @@ void llmAddWorkspaceTools(LlmChat& chat, std::function<std::string()> workspaceR
 		}
 		const int line = args.value("line", 0);
 		const int limit = args.value("limit", 0);
-		auto text = CodeBridge::readText(ecs, path, line, limit);
+		auto text = codeBridge::readText(ecs, path, line, limit);
 		if (!text) {
 			err = "file not found: " + path;
 			return {};
@@ -67,7 +67,7 @@ void llmAddWorkspaceTools(LlmChat& chat, std::function<std::string()> workspaceR
 			err = "path outside workspace";
 			return {};
 		}
-		if (!CodeBridge::writeText(ecs, path, content)) {
+		if (!codeBridge::writeText(ecs, path, content)) {
 			err = "write failed: " + path;
 			return {};
 		}
